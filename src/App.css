@@ -1,0 +1,89 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+/* Dark gradient background */
+
+body{
+  background:linear-gradient(135deg,#1f1c2c,#928dab);
+}
+
+/* Layout split */
+
+.layout{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:40px;
+}
+
+/* Left panel */
+
+.panel{
+  background:#ffffff;
+  padding:30px;
+  border-radius:12px;
+  width:280px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.panel h2{
+  text-align:center;
+}
+
+.panel input{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.panel button{
+  padding:10px;
+  background:#333;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.panel button:hover{
+  background:#555;
+}
+
+/* Right display */
+
+.display{
+  background:#ffffff;
+  padding:40px;
+  border-radius:12px;
+  text-align:center;
+  width:250px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.emoji{
+  font-size:50px;
+  margin-bottom:10px;
+}
+
+.temp{
+  font-size:28px;
+  font-weight:bold;
+}
+
+/* States */
+
+.loading{
+  color:#555;
+}
+
+.error{
+  color:red;
+}
